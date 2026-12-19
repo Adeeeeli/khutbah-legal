@@ -1,16 +1,16 @@
 ---
-title: Qutbah, privacy policy
+title: khtba, privacy policy
 ---
 
-# Qutbah: privacy policy
+# khtba: privacy policy
 
-Last updated 11 December 2026
+Last updated 19 December 2026
 
 ## The short version
 
 There is no account, no sign-up, no analytics, no advertising and no tracking. Nothing you record is stored on any server of ours.
 
-Qutbah is not, however, fully offline, and we will not describe it that way. This section says exactly what leaves your phone, and when.
+khtba is not, however, fully offline, and we will not describe it that way. This section says exactly what leaves your phone, and when.
 
 ## Speech recognition
 
@@ -20,15 +20,17 @@ If that model cannot run on your phone, the app uses Apple's speech recognition 
 
 ## Translation
 
-A first translation is produced on your device by Apple's translation framework.
+The translation is made on your device, by khtba's own translation model, which is part of the app. Apple's translation framework, also on your device, takes over where ours cannot help.
 
-If you add your own API key or subscribe, AI translation is switched on. The transcribed Arabic text of a line, together with the previous line's English for context, is sent to an AI provider to be tidied and retranslated. Text only: your audio is never sent to that provider. Nothing identifying you is attached to the request, and we do not log it.
+If you add your own API key, an AI provider is used as a backup for what your phone cannot translate. The transcribed Arabic text is then sent to it, together with the last few sentences of English for context and the text of any verse that was recognised. Text only: your audio is never sent to that provider. Nothing identifying you is attached to the request, and we do not log it.
 
-AI translation can be switched off in Settings. With it off, or with no key and no subscription, no text leaves the phone at all and translation is done by Apple's on-device translator.
+The AI backup can be switched off in Settings. With it off, or with no key of your own, no text leaves the phone at all. Buying the lifetime plan does not change this: it adds the spoken English, which is made on your phone.
 
-If you subscribe, the request passes through our own relay, which checks that the subscription is active and hands the text on to the AI provider, Groq, without keeping it.
+These requests go to your provider under your own account, and that provider's privacy policy governs them.
 
-If you have entered your own API key, these requests go to your provider under your own account, and that provider's privacy policy governs them.
+## Spoken English
+
+The voice in your headphones is made on your phone by a voice built into the app. Nothing is sent anywhere to make it.
 
 ## Citations stay on the device
 
@@ -46,7 +48,7 @@ The microphone is used only while you are recording a session, and only for live
 
 ## Children
 
-Qutbah collects nothing about anyone, including children.
+khtba collects nothing about anyone, including children.
 
 ## Contact
 
